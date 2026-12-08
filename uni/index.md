@@ -28,7 +28,7 @@ I graduated from TU Wien in mathematics, then in November 2015 became a
 
 | Date | Topic | Setting |
 | :--- | :--- | :--- |
-| 2026-12-07 | [[<span style="color:#00CD66">slides</span>](talks/2026-12-07_2021-08-20_Presentation-Summary_MM-GalacticQuasi-polynomialQuantumAlgorithms.pdf)] Galactic Quasi-polynomial Quantum Algorithms | 📚⭕@Cyberagentur ([<span style="color:#00CD66">link...</span>](https://www.cyberagentur.de)) |
+| 2026-12-07 | [[<span style="color:#00CD66">slides</span>](talks/2026-12-07_Presentation-Summary_MM-OnEfficientQuantumAlgorithmsForLattices.pdf)] On Efficient Quantum Algorithms For Lattices | 📚⭕@Cyberagentur ([<span style="color:#00CD66">link...</span>](https://www.cyberagentur.de)) |
 | 2026-11-24 | [[<span style="color:#00CD66">slides</span>](talks/2026-11-24_SeitenkanalresilienzPost-QuantumKryptologie_MM.pdf)] Seitenkanalresilienz in der Post-Quantum Kryptologie | Bonn@Quantenkrypto-Symposium ([<span style="color:#00CD66">link...</span>](https://www.ITZBund.de)) |
 | 2025-06-10 | [[<span style="color:#00CD66">slides</span>](talks/2025-06-10_HomomorphicEncryption_MM.pdf)] Homomorphe Verschlüsselung: Eine kryptologische Perspektive | Berlin@TechTalk25 ([<span style="color:#00CD66">link...</span>](https://www.bmi.bund.de)) |
 | 2025-05-06 | [[<span style="color:#00CD66">slides</span>](talks/2025-05-06_CloudComputing_MM.pdf)] Sichere Cloud-Nutzung: Eine kryptologische Perspektive | München@TechZoom25 ([<span style="color:#00CD66">link...</span>](https://www.zitis.bund.de)) |
